@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="long-pearl-div-4h7" viewBox="0 1 600 22" width="100%" height="22">
+  <defs>
+    <!-- Pearl Body Iridescence -->
+    <radialGradient id="pd-pearl-4h7" cx="40%" cy="36%" r="64%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#fffdf0"/>
+      <stop offset="50%" stop-color="#f8e5f5"/>
+      <stop offset="72%" stop-color="#d3f1ff"/>
+      <stop offset="90%" stop-color="#f3d79b"/>
+      <stop offset="100%" stop-color="#c59635"/>
+    </radialGradient>
+
+    <!-- Pearl Luminous Glow -->
+    <radialGradient id="pd-glow-4h7" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#fff1c2" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#d4b455" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Metallic Gold Gradient -->
+    <linearGradient id="pd-gold-4h7" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#694005"/>
+      <stop offset="12%" stop-color="#b8860b"/>
+      <stop offset="26%" stop-color="#f3cd50"/>
+      <stop offset="38%" stop-color="#fff6cc"/>
+      <stop offset="50%" stop-color="#f7d560"/>
+      <stop offset="65%" stop-color="#d4af37"/>
+      <stop offset="80%" stop-color="#b8860b"/>
+      <stop offset="100%" stop-color="#694005"/>
+    </linearGradient>
+
+    <!-- Gold Accent Vertical -->
+    <linearGradient id="pd-vgold-4h7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8cc"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#543102"/>
+    </linearGradient>
+
+    <!-- Star / Sparkle Shape -->
+    <g id="pd-spk-4h7">
+      <path d="M0-6.5C.2-1.8 1.8-.2 6.5 0 1.8.2.2 1.8 0 6.5-.2 1.8-1.8.2-6.5 0-1.8-.2-.2-1.8 0-6.5Z" fill="#ffffff"/>
+      <polygon points="0,-3.5 1.2,-1.2 3.5,0 1.2,1.2 0,3.5 -1.2,1.2 -3.5,0 -1.2,-1.2" fill="#fffbe0"/>
+    </g>
+
+    <!-- Small Pearl Bead -->
+    <g id="pd-bead-4h7">
+      <circle cx="0" cy="0" r="2" fill="url(#pd-pearl-4h7)" stroke="#5c3702" stroke-width="0.35"/>
+      <circle cx="-0.6" cy="-0.6" r="0.5" fill="#ffffff" opacity="0.9"/>
+    </g>
+
+    <!-- Symmetrical Half-Wing (Left) -->
+    <g id="pd-wing-4h7">
+      <!-- Main Continuous Flowing Filigree Strand -->
+      <path d="M-12 12 C-28 10.5 -48 9 -66 10 C-85 11 -105 12.5 -125 11.5 C-145 10.5 -165 9.5 -185 10 C-205 10.5 -225 12 -245 11.5 C-265 11 -280 10 -293 11.8" fill="none" stroke="url(#pd-gold-4h7)" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M-12 12.5 C-28 13.5 -48 14.5 -66 14 C-85 13.5 -105 11 -125 12 C-145 13 -165 14.5 -185 13.5 C-205 12.5 -225 11 -245 12 C-265 13 -280 13.5 -293 12.2" fill="none" stroke="url(#pd-gold-4h7)" stroke-width="0.8" stroke-linecap="round"/>
+
+      <!-- Accent Arabesque Flourishes -->
+      <path d="M-22 11.5 C-36 7.5 -52 6.5 -68 10 C-54 7.5 -40 8.5 -28 11" fill="url(#pd-vgold-4h7)" stroke="#5c3702" stroke-width="0.35"/>
+      <path d="M-75 12 C-92 15.5 -112 15.5 -128 12 C-112 14.5 -92 14.5 -80 12.5" fill="url(#pd-vgold-4h7)" stroke="#5c3702" stroke-width="0.35"/>
+      <path d="M-135 11 C-152 7.5 -172 7 -190 10.5 C-175 8 -155 8.5 -142 11" fill="url(#pd-vgold-4h7)" stroke="#5c3702" stroke-width="0.35"/>
+      <path d="M-195 12.5 C-212 15 -232 15 -248 12 C-232 14 -212 14 -200 12.8" fill="url(#pd-vgold-4h7)" stroke="#5c3702" stroke-width="0.35"/>
+      <path d="M-252 11.5 C-265 8.5 -278 8.5 -289 11.5 C-278 9.5 -265 9.5 -256 11.5" fill="url(#pd-vgold-4h7)" stroke="#5c3702" stroke-width="0.35"/>
+
+      <!-- Fine Needle Tip Terminal -->
+      <path d="M-292 12 L-298 12" fill="none" stroke="url(#pd-gold-4h7)" stroke-width="1.1" stroke-linecap="round"/>
+      <circle cx="-298" cy="12" r="1" fill="#fff" stroke="#5c3702" stroke-width="0.4"/>
+
+      <!-- Sparkling Diamond Stars Interspersed -->
+      <use href="#pd-spk-4h7" x="-45" y="11.5" transform="scale(0.85)"/>
+      <use href="#pd-spk-4h7" x="-105" y="12" transform="scale(0.7)"/>
+      <use href="#pd-spk-4h7" x="-165" y="11.5" transform="scale(0.75)"/>
+      <use href="#pd-spk-4h7" x="-225" y="12" transform="scale(0.65)"/>
+
+      <!-- Pearl Beads Interspersed -->
+      <use href="#pd-bead-4h7" x="-25" y="12"/>
+      <use href="#pd-bead-4h7" x="-78" y="12"/>
+      <use href="#pd-bead-4h7" x="-135" y="11.5"/>
+      <use href="#pd-bead-4h7" x="-195" y="12"/>
+      <use href="#pd-bead-4h7" x="-252" y="12"/>
+      <use href="#pd-bead-4h7" x="-282" y="12" transform="scale(0.75)"/>
+
+      <!-- Small Satellite Diamond Studs -->
+      <polygon points="-58,9 -56.5,10.5 -58,12 -59.5,10.5" fill="#fff" stroke="#5c3702" stroke-width="0.3"/>
+      <polygon points="-118,13.5 -116.5,15 -118,16.5 -119.5,15" fill="#fff" stroke="#5c3702" stroke-width="0.3"/>
+      <polygon points="-178,9 -176.5,10.5 -178,12 -179.5,10.5" fill="#fff" stroke="#5c3702" stroke-width="0.3"/>
+      <polygon points="-238,13.5 -236.5,15 -238,16.5 -239.5,15" fill="#fff" stroke="#5c3702" stroke-width="0.3"/>
+    </g>
+  </defs>
+
+  <!-- BACKGROUND/CONTAINER (CENTERED AT X=300, Y=12) -->
+  <g id="pd-body-4h7">
+    <!-- Symmetric Left Wing -->
+    <use href="#pd-wing-4h7" transform="translate(300, 0)"/>
+
+    <!-- Symmetric Right Wing (Mirrored) -->
+    <use href="#pd-wing-4h7" transform="translate(300, 0) scale(-1, 1)"/>
+
+    <!-- Central Pearl Cradle / Filigree Leaf Wraps -->
+    <g transform="translate(300, 12)">
+      <!-- Soft Pearl Glow -->
+      <circle cx="0" cy="0" r="10" fill="url(#pd-glow-4h7)"/>
+
+      <!-- Golden Petals / Cradle -->
+      <path d="M-9 -3 C-10 1 -7 5 -3 7.5 C-1 8.5 1 8.5 3 7.5 C7 5 10 1 9 -3 C7 2 3 5 0 5 C-3 5 -7 2 -9 -3 Z" fill="url(#pd-vgold-4h7)" stroke="#5c3702" stroke-width="0.5"/>
+      <path d="M-9 -3 C-6 -7 -2 -9 0 -9 C2 -9 6 -7 9 -3 C5 -6 2 -7 0 -7 C-2 -7 -5 -6 -9 -3 Z" fill="url(#pd-vgold-4h7)" stroke="#5c3702" stroke-width="0.5"/>
+
+      <!-- Central Luminous Pearl -->
+      <circle cx="0" cy="0" r="5.2" fill="url(#pd-pearl-4h7)" stroke="#5c3702" stroke-width="0.45"/>
+      <circle cx="0" cy="0" r="5.2" fill="url(#pd-glow-4h7)" opacity="0.3"/>
+
+      <!-- Specular Highlight & Glint -->
+      <ellipse cx="-1.5" cy="-1.5" rx="1.6" ry="1.1" transform="rotate(-30 -1.5 -1.5)" fill="#ffffff" opacity="0.95"/>
+      <circle cx="-2.2" cy="-2.2" r="0.4" fill="#ffffff"/>
+
+      <!-- Immediate Flanking Pearl Studs -->
+      <use href="#pd-bead-4h7" x="-10" y="0" transform="scale(0.9)"/>
+      <use href="#pd-bead-4h7" x="10" y="0" transform="scale(0.9)"/>
+
+      <!-- Top & Bottom Sparkle Accents -->
+      <use href="#pd-spk-4h7" x="0" y="-10" transform="scale(0.7)"/>
+      <use href="#pd-spk-4h7" x="0" y="10" transform="scale(0.7)"/>
+    </g>
+  </g>
+</svg>
